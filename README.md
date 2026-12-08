@@ -41,7 +41,7 @@ RMSE relative to naive, across all five series (below 1.0 means better than naiv
 ## Run it
 
 ```bash
-pip install pandas numpy scikit-learn matplotlib
+pip install -r requirements.txt
 python forecast.py                         # AAPL
 python forecast.py --ticker MSFT           # any column: MSFT, IBM, SBUX, AAPL, GSPC
 python forecast.py --csv prices.csv --ticker Close   # your own data, needs a Date column
