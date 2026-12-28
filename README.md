@@ -1,5 +1,7 @@
 # Stock price forecaster
 
+[![Run](https://github.com/Rakibul475/Stock-forecaster/actions/workflows/run.yml/badge.svg)](https://github.com/Rakibul475/Stock-forecaster/actions/workflows/run.yml)
+
 Predicts tomorrow's closing price from past prices and tests whether machine learning beats the simplest possible guess, "tomorrow's price = today's price".
 
 ## Data
